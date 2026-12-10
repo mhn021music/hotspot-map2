@@ -1,0 +1,51 @@
+#hmb-box .hmb-sc{background:#f0f6fc;border:1px solid #c5d9ed;border-radius:6px;padding:10px 12px;line-height:2}
+#hmb-ed{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:18px;align-items:start;margin-top:10px}
+@media (max-width:1100px){#hmb-ed{grid-template-columns:1fr}}
+.hmb-toolbar{display:flex;gap:10px;align-items:center;margin-bottom:8px;flex-wrap:wrap}
+#hmb-hint{font-size:12px;color:#646970}
+#hmb-canvas{position:relative;line-height:0;border:1px solid #c3c4c7;border-radius:6px;overflow:hidden;background:#fff;user-select:none;-webkit-user-select:none}
+#hmb-canvas.add-mode{cursor:crosshair;outline:3px solid #2271b1}
+#hmb-img{display:block;width:100%;height:auto;pointer-events:none}
+#hmb-layer{position:absolute;left:0;top:0;right:0;bottom:0}
+.hmb-ed-lines{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible;filter:drop-shadow(0 0 1px rgba(0,0,0,.6))}
+.hmb-ed-lines line{stroke:#fff;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.hmb-ed-lines line.sel{stroke:#2271b1;stroke-width:2.2}
+.hmb-ed-dot{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:rgba(255,255,255,.9);border:3px solid #d63638;color:#1d2327;font:700 12px/20px sans-serif;text-align:center;cursor:grab;touch-action:none;z-index:4}
+.hmb-ed-dot.sel{border-color:#2271b1;background:#fff;box-shadow:0 0 0 4px rgba(34,113,177,.3)}
+.hmb-ed-label{position:absolute;transform:translate(-50%,-50%);background:#FBEADB;color:#0D1B2A;border-radius:8px;padding:5px 10px;font:700 12px/1.4 sans-serif;white-space:nowrap;cursor:grab;touch-action:none;z-index:5;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.hmb-ed-label.sel{background:#2271b1;color:#fff}
+.hmb-ed-area{position:absolute;border:2px dashed #fff;background:rgba(34,113,177,.12);border-radius:8px;cursor:move;touch-action:none;z-index:1;box-shadow:0 0 0 1px rgba(0,0,0,.4)}
+.hmb-ed-area.sel{border-color:#2271b1;background:rgba(34,113,177,.25)}
+.hmb-ed-rs{position:absolute;right:-7px;bottom:-7px;width:16px;height:16px;background:#2271b1;border:2px solid #fff;border-radius:50%;cursor:nwse-resize;touch-action:none}
+#hmb-noimg{margin:10px 0;padding:30px;text-align:center;background:#f6f7f7;border:1px dashed #c3c4c7;border-radius:6px}
+#hmb-list{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+#hmb-list .button{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#hmb-form{background:#f6f7f7;border:1px solid #dcdcde;border-radius:6px;padding:12px}
+#hmb-form h4{margin:0 0 10px}
+#hmb-form label.f{display:block;margin:0 0 10px;font-weight:600}
+#hmb-form label.f input[type=text],#hmb-form label.f input[type=number],#hmb-form label.f textarea,#hmb-form .hmb-item input[type=text],#hmb-form .hmb-item select{width:100%;margin-top:4px}
+#hmb-form .chk{display:block;margin:0 0 8px}
+#hmb-form .hmb-item{background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:8px;margin-bottom:8px;display:grid;gap:6px}
+#hmb-form .hmb-item-top{display:flex;gap:8px;justify-content:space-between;align-items:center}
+#hmb-form .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.hmb-muted{color:#646970}
+.hmb-settings th{width:260px}
+.hmb-catpick{margin:0 0 12px}
+.hmb-sel{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.hmb-chip{display:flex;align-items:center;gap:6px;background:#fff;border:1px solid #2271b1;border-radius:6px;padding:4px 8px}
+.hmb-chip .n{flex:1;font-weight:600}
+.hmb-chip button{border:0;background:#f0f0f1;border-radius:4px;cursor:pointer;min-width:24px;height:24px;line-height:1;padding:0}
+.hmb-chip button:hover{background:#dcdcde}
+.hmb-catlist{max-height:220px;overflow:auto;background:#fff;border:1px solid #dcdcde;border-radius:6px;padding:6px 8px;margin-top:6px}
+.hmb-catlist label{display:block;padding:3px 0;cursor:pointer}
+.hmb-catpick input[type=search]{width:100%}
+
+.hmb-guide{background:#f0f6fc;border:1px solid #c5d9ed;border-radius:6px;padding:8px 14px;margin:0 0 14px}
+.hmb-guide summary{cursor:pointer;font-weight:700;padding:4px 0}
+.hmb-guide-body{line-height:1.9}
+.hmb-guide-body ol{margin:6px 0 10px;padding-inline-start:22px}
+.hmb-desc{margin:6px 0 0!important;line-height:1.8;max-width:760px}
+.hmb-help{margin:2px 0 12px;font-size:12px;line-height:1.8;color:#50575e}
+.hmb-help strong{color:#1d2327}
+#hmb-form .hmb-help{margin-top:-4px}
+#hmb-form .chk + .hmb-help{margin-inline-start:24px}
